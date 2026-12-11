@@ -3,12 +3,24 @@
     <channel>
         <title>Murmur</title>
         <item>
+            <title>0.2.1</title>
+            <pubDate>Fri, 11 Dec 2026 11:17:24 -0500</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/kodatius/murmur-releases/main/Murmur-0.2.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/kodatius/murmur-releases/releases/download/v0.2.1/Murmur-0.2.1.zip" length="28428551" type="application/octet-stream" sparkle:edSignature="dFcMFfw+nW3xNA3wsM+6++M/J7BSgjCV1Yh7eeijX9bdHiVjEdWRSeOtfxYEw6wnMZOMGVKPPn28YzhqGidmCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/kodatius/murmur-releases/releases/download/v0.2.1/Murmur2-1.delta" sparkle:deltaFrom="1" length="20446170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pMVvB4MOsT52S4+XtRKpllyczuGMEpZK8f4M7JTRqyo1Ue9RAH/Av6svicKEkotSr8dFdIigTA/Gt26NUn02Dg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Tue, 08 Dec 2026 15:34:42 -0500</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kodatius/murmur-releases/releases/download/v0.2.0/Murmur-0.2.0.zip" length="9125286" type="application/octet-stream" sparkle:edSignature="RTOgy+Kq8v/oq4w4V1qc36LARuAyRajImMhDDcK6HxjAOlOOt0uP/5f0AohGICZcQuV2h3yQ9HQKmJCvsif+CQ=="/>
+            <enclosure url="https://github.com/kodatius/murmur-releases/releases/download/v0.2.1/Murmur-0.2.0.zip" length="9125286" type="application/octet-stream" sparkle:edSignature="RTOgy+Kq8v/oq4w4V1qc36LARuAyRajImMhDDcK6HxjAOlOOt0uP/5f0AohGICZcQuV2h3yQ9HQKmJCvsif+CQ=="/>
         </item>
     </channel>
 </rss>
